@@ -1,4 +1,4 @@
-# Shadow Biosphere — an archive-only search
+![Shadow Biosphere: A search of existing archives for a second origin of life on Earth](.github/banner.svg)
 
 Can a second, independent origin of life on Earth be detected in data that has
 already been collected? No new experiments, no new samples. Only archives.
